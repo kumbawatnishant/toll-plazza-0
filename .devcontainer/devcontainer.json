@@ -1,0 +1,14 @@
+{
+  "name": "Toll Plugin PHP Devcontainer",
+  "image": "mcr.microsoft.com/vscode/devcontainers/php:8.2",
+  "postCreateCommand": "php -v && php -l wordpress-plugin/toll-collection-escpos/toll-collection-escpos.php || true",
+  "remoteUser": "vscode",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-azuretools.vscode-docker",
+        "editorconfig.editorconfig"
+      ]
+    }
+  }
+}

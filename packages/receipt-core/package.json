@@ -1,0 +1,16 @@
+{
+  "name": "@toll/receipt-core",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "dependencies": {
+    "@toll/types": "workspace:0.1.0"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^1.2.0",
+    "@types/node": "^20.3.1"
+  }
+}

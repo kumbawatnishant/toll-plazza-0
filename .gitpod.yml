@@ -1,0 +1,13 @@
+image: gitpod/workspace-full
+
+tasks:
+  - init: |
+      php -v
+      php -l wordpress-plugin/toll-collection-escpos/toll-collection-escpos.php || true
+  - command: |
+      cd wordpress-plugin/toll-collection-escpos
+      composer require mike42/escpos-php || true
+
+ports:
+  - port: 8000
+    onOpen: open-preview
